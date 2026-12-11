@@ -1,0 +1,7 @@
+# 本地数据与检查缓存不进入 Git。
+.local/
+.test-*/
+.checks-*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
